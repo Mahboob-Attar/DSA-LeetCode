@@ -10,30 +10,32 @@ class Solution {
             size[i] = 1;
         }
 
-        // Connect indices that can be swapped
         for (List<Integer> pair : pairs) {
-            int a = pair.get(0);
-            int b = pair.get(1);
-
-            union(parent, size, a, b);
+            union(parent, size, pair.get(0), pair.get(1));
         }
 
-        // Collect characters belonging to the same component
-        Map<Integer, PriorityQueue<Character>> groups = new HashMap<>();
+        Map<Integer, List<Character>> groups = new HashMap<>();
 
         for (int i = 0; i < n; i++) {
             int root = find(parent, i);
-
-            groups.putIfAbsent(root, new PriorityQueue<>());
-            groups.get(root).offer(s.charAt(i));
+            groups.computeIfAbsent(root, key -> new ArrayList<>())
+                  .add(s.charAt(i));
         }
 
-        // Build the smallest possible string
+        // Sort characters in every connected component
+        for (List<Character> chars : groups.values()) {
+            Collections.sort(chars);
+        }
+
+        Map<Integer, Integer> positions = new HashMap<>();
         StringBuilder result = new StringBuilder();
 
         for (int i = 0; i < n; i++) {
             int root = find(parent, i);
-            result.append(groups.get(root).poll());
+            int index = positions.getOrDefault(root, 0);
+
+            result.append(groups.get(root).get(index));
+            positions.put(root, index + 1);
         }
 
         return result.toString();
@@ -50,9 +52,7 @@ class Solution {
         int rootA = find(parent, a);
         int rootB = find(parent, b);
 
-        if (rootA == rootB) {
-            return;
-        }
+        if (rootA == rootB) return;
 
         if (size[rootA] < size[rootB]) {
             parent[rootA] = rootB;
