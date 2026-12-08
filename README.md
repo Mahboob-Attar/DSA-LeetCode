@@ -194,6 +194,7 @@ DSA
 | [0832-flipping-an-image](https://github.com/Mahboob-Attar/DSA/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/Mahboob-Attar/DSA/tree/master/0860-lemonade-change) |
 | [0892-surface-area-of-3d-shapes](https://github.com/Mahboob-Attar/DSA/tree/master/0892-surface-area-of-3d-shapes) |
+| [0896-monotonic-array](https://github.com/Mahboob-Attar/DSA/tree/master/0896-monotonic-array) |
 | [0908-smallest-range-i](https://github.com/Mahboob-Attar/DSA/tree/master/0908-smallest-range-i) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Mahboob-Attar/DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0929-unique-email-addresses](https://github.com/Mahboob-Attar/DSA/tree/master/0929-unique-email-addresses) |
