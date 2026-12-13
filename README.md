@@ -26,6 +26,7 @@ DSA
 | [0263-ugly-number](https://github.com/Mahboob-Attar/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Mahboob-Attar/DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Mahboob-Attar/DSA/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/Mahboob-Attar/DSA/tree/master/0326-power-of-three) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Mahboob-Attar/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0441-arranging-coins](https://github.com/Mahboob-Attar/DSA/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mahboob-Attar/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -60,6 +61,7 @@ DSA
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mahboob-Attar/DSA/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Mahboob-Attar/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0326-power-of-three](https://github.com/Mahboob-Attar/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Mahboob-Attar/DSA/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
