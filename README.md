@@ -45,6 +45,7 @@ DSA
 | [0989-add-to-array-form-of-integer](https://github.com/Mahboob-Attar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1037-valid-boomerang](https://github.com/Mahboob-Attar/DSA/tree/master/1037-valid-boomerang) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Mahboob-Attar/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1175-prime-arrangements](https://github.com/Mahboob-Attar/DSA/tree/master/1175-prime-arrangements) |
 | [1201-ugly-number-iii](https://github.com/Mahboob-Attar/DSA/tree/master/1201-ugly-number-iii) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Mahboob-Attar/DSA/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mahboob-Attar/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -561,6 +562,7 @@ DSA
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Mahboob-Attar/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1175-prime-arrangements](https://github.com/Mahboob-Attar/DSA/tree/master/1175-prime-arrangements) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -648,4 +650,12 @@ DSA
 |  |
 | ------- |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/Mahboob-Attar/DSA/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Sieve Theory
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/Mahboob-Attar/DSA/tree/master/1175-prime-arrangements) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/Mahboob-Attar/DSA/tree/master/1175-prime-arrangements) |
 <!---LeetCode Topics End-->
