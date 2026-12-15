@@ -16,6 +16,7 @@ DSA
 | [0007-reverse-integer](https://github.com/Mahboob-Attar/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Mahboob-Attar/DSA/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/Mahboob-Attar/DSA/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/Mahboob-Attar/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Mahboob-Attar/DSA/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Mahboob-Attar/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Mahboob-Attar/DSA/tree/master/0069-sqrtx) |
@@ -90,6 +91,7 @@ DSA
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Mahboob-Attar/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Mahboob-Attar/DSA/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Mahboob-Attar/DSA/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Mahboob-Attar/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Mahboob-Attar/DSA/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Mahboob-Attar/DSA/tree/master/0125-valid-palindrome) |
@@ -458,6 +460,7 @@ DSA
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Mahboob-Attar/DSA/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Mahboob-Attar/DSA/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Mahboob-Attar/DSA/tree/master/0258-add-digits) |
 | [0495-teemo-attacking](https://github.com/Mahboob-Attar/DSA/tree/master/0495-teemo-attacking) |
