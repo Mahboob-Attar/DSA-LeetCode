@@ -56,6 +56,7 @@ DSA
 | [2409-count-days-spent-together](https://github.com/Mahboob-Attar/DSA/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/Mahboob-Attar/DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mahboob-Attar/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mahboob-Attar/DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Mahboob-Attar/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -260,6 +261,7 @@ DSA
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mahboob-Attar/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mahboob-Attar/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mahboob-Attar/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3693-climbing-stairs-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mahboob-Attar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -346,6 +348,7 @@ DSA
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Mahboob-Attar/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Mahboob-Attar/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/Mahboob-Attar/DSA/tree/master/0832-flipping-an-image) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Binary Search
 |  |
 | ------- |
