@@ -120,6 +120,7 @@ DSA
 | [0521-longest-uncommon-subsequence-i](https://github.com/Mahboob-Attar/DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0551-student-attendance-record-i](https://github.com/Mahboob-Attar/DSA/tree/master/0551-student-attendance-record-i) |
 | [0709-to-lower-case](https://github.com/Mahboob-Attar/DSA/tree/master/0709-to-lower-case) |
+| [0796-rotate-string](https://github.com/Mahboob-Attar/DSA/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/Mahboob-Attar/DSA/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/Mahboob-Attar/DSA/tree/master/0806-number-of-lines-to-write-string) |
 | [0844-backspace-string-compare](https://github.com/Mahboob-Attar/DSA/tree/master/0844-backspace-string-compare) |
@@ -683,4 +684,8 @@ DSA
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mahboob-Attar/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Mahboob-Attar/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
