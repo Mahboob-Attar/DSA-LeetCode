@@ -1,17 +1,17 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        int max1 = 0;
-        int max2 = 0;
+        int first = 0;
+        int second = 0;
 
         for (int num : nums) {
-            if (num > max1) {
-                max2 = max1;
-                max1 = num;
-            } else if (num > max2) {
-                max2 = num;
+            if (num > first) {
+                second = first;
+                first = num;
+            } else if (num > second) {
+                second = num;
             }
         }
 
-        return (max1 - 1) * (max2 - 1);
+        return (first - 1) * (second - 1);
     }
 }
