@@ -281,6 +281,7 @@ DSA
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3693-climbing-stairs-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3693-climbing-stairs-ii) |
+| [3731-find-missing-elements](https://github.com/Mahboob-Attar/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mahboob-Attar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Mahboob-Attar/DSA/tree/master/3934-smallest-unique-subarray) |
@@ -311,6 +312,7 @@ DSA
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mahboob-Attar/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Mahboob-Attar/DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahboob-Attar/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/Mahboob-Attar/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -342,6 +344,7 @@ DSA
 | [2262-total-appeal-of-a-string](https://github.com/Mahboob-Attar/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Mahboob-Attar/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mahboob-Attar/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/Mahboob-Attar/DSA/tree/master/3731-find-missing-elements) |
 | [3934-smallest-unique-subarray](https://github.com/Mahboob-Attar/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
