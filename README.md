@@ -66,6 +66,7 @@ DSA
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mahboob-Attar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Mahboob-Attar/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Mahboob-Attar/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -151,6 +152,7 @@ DSA
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mahboob-Attar/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mahboob-Attar/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mahboob-Attar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Mahboob-Attar/DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3983-subsequence-after-one-replacement) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Mahboob-Attar/DSA/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Dynamic Programming
@@ -525,6 +527,7 @@ DSA
 | [3360-stone-removal-game](https://github.com/Mahboob-Attar/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mahboob-Attar/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Mahboob-Attar/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Mahboob-Attar/DSA/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
