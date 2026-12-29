@@ -173,6 +173,7 @@ DSA
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Mahboob-Attar/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Mahboob-Attar/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mahboob-Attar/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mahboob-Attar/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Manacher
@@ -283,6 +284,7 @@ DSA
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mahboob-Attar/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3731-find-missing-elements](https://github.com/Mahboob-Attar/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mahboob-Attar/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -386,6 +388,7 @@ DSA
 | [0832-flipping-an-image](https://github.com/Mahboob-Attar/DSA/tree/master/0832-flipping-an-image) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Mahboob-Attar/DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mahboob-Attar/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Binary Search
 |  |
 | ------- |
@@ -691,6 +694,7 @@ DSA
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mahboob-Attar/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -731,4 +735,12 @@ DSA
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mahboob-Attar/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mahboob-Attar/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
